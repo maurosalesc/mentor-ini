@@ -339,7 +339,7 @@ select:focus{outline:none;border-color:var(--accent-border);}
 
   <!-- HOY -->
   <div id="ctab-hoy">
-    <div class="progr-banner"><span style="font-size:18px;flex-shrink:0">📈</span><div class="ptxt" id="fase-txt"><strong>Bloque de hipertrofia — Gym:</strong> 6 días Push/Pull/Legs A-B. Rango 6-12 reps, 1-2 reps en reserva, descanso 2 min. Sube peso cuando llegues al tope de reps.</div></div>
+    <div class="progr-banner"><span style="font-size:18px;flex-shrink:0">📈</span><div class="ptxt" id="fase-txt"><strong>Hipertrofia en máquinas:</strong> 6 días Push/Pull/Legs A-B. Espalda siempre apoyada, sin cargas axiales. 8-12 reps, 1-2 en reserva, sube peso al llegar al tope.</div></div>
     <div class="stats-grid-2">
       <div class="stat-card"><div class="stat-num" id="cs-entrenos">0<span style="font-size:14px;color:var(--text3)">/6</span></div><div class="stat-lbl">Esta semana</div></div>
       <div class="stat-card"><div class="stat-num" id="cs-prot">0<span style="font-size:14px;color:var(--text3)">g</span></div><div class="stat-lbl">Proteína hoy</div></div>
@@ -422,11 +422,11 @@ select:focus{outline:none;border-color:var(--accent-border);}
     <div class="section">
       <div class="section-label">PLAN DEL MES — FASES</div>
       <div class="card">
-        <div style="margin-bottom:14px"><div style="display:flex;align-items:center;gap:8px;margin-bottom:5px"><span class="fase-badge">Semana 1</span></div><div style="font-size:14px;font-weight:500;margin-bottom:3px">Aprender máquinas</div><div style="font-size:13px;color:var(--text2);line-height:1.5">Cargas conservadoras, 2-3 reps en reserva. Piernas con prensa y peso muerto rumano; sin sentadillas profundas.</div></div>
+        <div style="margin-bottom:14px"><div style="display:flex;align-items:center;gap:8px;margin-bottom:5px"><span class="fase-badge">Semana 1</span></div><div style="font-size:14px;font-weight:500;margin-bottom:3px">Aprender máquinas</div><div style="font-size:13px;color:var(--text2);line-height:1.5">Cargas conservadoras, 2-3 reps en reserva. Espalda siempre apoyada; prensa a ~90° máximo.</div></div>
         <div style="height:0.5px;background:var(--border);margin:12px 0"></div>
         <div style="margin-bottom:14px"><div style="display:flex;align-items:center;gap:8px;margin-bottom:5px"><span class="fase-badge">Semana 2-3</span></div><div style="font-size:14px;font-weight:500;margin-bottom:3px">Subir carga</div><div style="font-size:13px;color:var(--text2);line-height:1.5">Doble progresión: al llegar al tope de reps, sube peso. 1-2 reps en reserva en todas las series.</div></div>
         <div style="height:0.5px;background:var(--border);margin:12px 0"></div>
-        <div><div style="display:flex;align-items:center;gap:8px;margin-bottom:5px"><span class="fase-badge">Semana 4</span></div><div style="font-size:14px;font-weight:500;margin-bottom:3px">Intensificar</div><div style="font-size:13px;color:var(--text2);line-height:1.5">Legs B con Smith/hack solo si el tendón respondió bien. Si hay fatiga acumulada, semana de descarga (−30% de peso).</div></div>
+        <div><div style="display:flex;align-items:center;gap:8px;margin-bottom:5px"><span class="fase-badge">Semana 4</span></div><div style="font-size:14px;font-weight:500;margin-bottom:3px">Intensificar</div><div style="font-size:13px;color:var(--text2);line-height:1.5">Si todo va bien, evalúa con tu fisio reintroducir peso libre ligero, un ejercicio a la vez. Si hay fatiga o molestia en espalda, semana de descarga (−30%).</div></div>
       </div>
     </div>
     <div class="section">
@@ -540,52 +540,52 @@ var PLAN_SEMANA=[
 ];
 var EJERCICIOS={
   pushA:[
-    {n:'Press de banca con barra',s:'4×6-10',f:'Escápulas juntas y abajo, pies firmes. Baja controlado al pecho medio (2 seg), empuja explosivo.',e:'Rebotar la barra o despegar la cadera.',p:'Al llegar a 10 reps en las 4 series, sube 2.5 kg.'},
-    {n:'Press inclinado con mancuernas',s:'3×8-12',f:'Banca a 30°. Baja hasta sentir estiramiento en el pecho alto, codos ~45°.',e:'Banca muy inclinada (se vuelve hombro).',p:'Al llegar a 12 reps, sube al siguiente par de mancuernas.'},
-    {n:'Press de hombro con mancuernas (sentado)',s:'3×8-12',f:'Espalda apoyada, core firme. Sube sin chocar las mancuernas arriba.',e:'Arquear la espalda baja.',p:'Dobla progresión: 12 reps limpias → más peso.'},
-    {n:'Elevaciones laterales',s:'3×12-15',f:'Codos ligeramente flexionados, sube hasta la altura del hombro. Baja en 2 seg.',e:'Balancear el torso para subir.',p:'Pausa de 1 seg arriba antes de subir peso.'},
-    {n:'Fondos en paralelas con lastre',s:'3×8-12',f:'Torso ligeramente inclinado, baja hasta 90° en codos.',e:'Bajar demasiado y cargar el hombro.',p:'Cinturón con 2.5 kg al llegar a 12 reps.'},
-    {n:'Extensión de tríceps en polea (cuerda)',s:'3×10-15',f:'Codos pegados al cuerpo, abre la cuerda abajo y aprieta.',e:'Mover los codos hacia adelante.',p:'Sube un bloque al llegar a 15 reps.'},
+    {n:'Press de pecho en máquina',s:'4×8-12',f:'Espalda y cabeza pegadas al respaldo, pies firmes. Empuja sin arquear la espalda baja.',e:'Despegar la cadera del asiento.',p:'Al llegar a 12 reps en las 4 series, sube una placa.'},
+    {n:'Press inclinado en máquina o Smith',s:'3×8-12',f:'Respaldo a 30°, espalda apoyada. Baja controlado a la parte alta del pecho.',e:'Arquear la lumbar para empujar más.',p:'Doble progresión: 12 reps limpias → más peso.'},
+    {n:'Press de hombro en máquina',s:'3×8-12',f:'Respaldo vertical bien apoyado, empuja sin bloquear codos.',e:'Asiento muy bajo o arquear la espalda.',p:'Sube una placa al llegar a 12 reps.'},
+    {n:'Elevaciones laterales sentado',s:'3×12-15',f:'Sentado con espalda apoyada, sube hasta la altura del hombro, baja en 2 seg.',e:'Balancear el torso.',p:'Pausa 1 seg arriba antes de subir peso.'},
+    {n:'Fondos en máquina asistida (o peso corporal)',s:'3×8-12',f:'Torso ligeramente inclinado, baja a 90° en codos. Sin lastre por ahora.',e:'Bajar demasiado y cargar el hombro.',p:'Reduce la asistencia poco a poco.'},
+    {n:'Extensión de tríceps en polea (cuerda)',s:'3×10-15',f:'Codos pegados, abre la cuerda abajo y aprieta. Core firme sin arquear.',e:'Mover los codos hacia adelante.',p:'Sube un bloque al llegar a 15 reps.'},
   ],
   pushB:[
-    {n:'Press inclinado en Smith o barra',s:'4×6-10',f:'Banca a 30°, baja a la parte alta del pecho. Codos ~45°.',e:'Rebotar en el pecho.',p:'Sube 2.5 kg al topar las 10 reps.'},
-    {n:'Cruces en polea (cable crossover)',s:'3×12-15',f:'Ligero arco en codos, junta las manos al frente apretando el pecho 1 seg.',e:'Usar demasiado peso y balancear el torso.',p:'Sube un bloque al llegar a 15 reps.'},
-    {n:'Press de hombro en máquina',s:'3×8-12',f:'Asiento a la altura que las manos queden a nivel de la oreja. Empuja sin bloquear codos.',e:'Asiento muy bajo.',p:'Dobla progresión: 12 reps → siguiente placa.'},
-    {n:'Elevaciones laterales en polea',s:'3×12-15',f:'Polea baja, brazo contrario. Tensión constante, sube hasta el hombro.',e:'Subir con impulso.',p:'Sube peso al llegar a 15 reps limpias.'},
-    {n:'Press de pecho en máquina',s:'3×10-12',f:'Espalda pegada, empuja sin despegar hombros del respaldo. Baja controlado.',e:'Soltar el peso en la bajada.',p:'Sube una placa al llegar a 12 reps.'},
-    {n:'Extensión de tríceps sobre la cabeza (polea)',s:'3×10-12',f:'Codos apuntando al frente, estira completo y aprieta.',e:'Abrir los codos hacia los lados.',p:'Sube un bloque al llegar a 12 reps.'},
+    {n:'Press de pecho en máquina (agarre neutro)',s:'4×8-12',f:'Espalda apoyada, agarre neutro cuida hombro. Control en la bajada.',e:'Soltar el peso rápido.',p:'Sube una placa al llegar a 12 reps.'},
+    {n:'Cruces en polea',s:'3×12-15',f:'Paso al frente, torso estable, ligero arco en codos, junta manos apretando pecho 1 seg.',e:'Balancear el torso o arquear la espalda.',p:'Sube un bloque al llegar a 15 reps.'},
+    {n:'Pec deck (aperturas en máquina)',s:'3×12-15',f:'Espalda pegada, junta con control y estira sin forzar el hombro.',e:'Peso excesivo.',p:'Sube una placa al llegar a 15 reps.'},
+    {n:'Elevaciones laterales en polea',s:'3×12-15',f:'Brazo contrario, tensión constante, sube hasta el hombro.',e:'Subir con impulso.',p:'Sube peso al llegar a 15 reps limpias.'},
+    {n:'Press de hombro en máquina',s:'3×10-12',f:'Respaldo apoyado, rango cómodo.',e:'Arquear la lumbar.',p:'Sube una placa al llegar a 12 reps.'},
+    {n:'Extensión de tríceps sobre la cabeza (polea)',s:'3×10-12',f:'Core firme, costillas abajo, estira completo y aprieta.',e:'Arquear la espalda al estirar.',p:'Sube un bloque al llegar a 12 reps.'},
   ],
   pullA:[
-    {n:'Dominadas con lastre',s:'4×6-10',f:'Cuelga muerto, jala codos hacia abajo, mentón sobre la barra. Baja en 2-3 seg.',e:'Usar impulso. Si no llegas a 6, usa la máquina asistida.',p:'Al llegar a 10 reps, agrega 2.5 kg con cinturón.'},
-    {n:'Remo con barra',s:'4×6-10',f:'Torso a ~45°, espalda neutra. Jala la barra hacia el ombligo.',e:'Subir el torso para ayudarte.',p:'Sube 2.5 kg al topar 10 reps.'},
-    {n:'Jalón al pecho agarre neutro',s:'3×8-12',f:'Pecho arriba, jala hacia la clavícula llevando codos a las costillas.',e:'Echarse hacia atrás y balancearse.',p:'Sube una placa al llegar a 12 reps.'},
-    {n:'Face pull',s:'3×12-15',f:'Cuerda a la altura de la cara, jala abriendo codos hacia atrás.',e:'Peso excesivo que usa trapecio.',p:'Pausa de 1 seg al final; luego sube peso.'},
-    {n:'Curl de bíceps con barra EZ',s:'3×8-12',f:'Codos pegados al torso, sube sin balancear, baja en 2 seg.',e:'Balancear el cuerpo.',p:'Sube 2 kg al llegar a 12 reps.'},
-    {n:'Elevación de piernas colgado',s:'3×12-15',f:'Sin impulso, sube controlado y pausa arriba.',e:'Hacer swing.',p:'Piernas rectas o agrega lastre ligero.'},
+    {n:'Jalón al pecho agarre neutro',s:'4×8-12',f:'Pecho arriba, jala a la clavícula llevando codos a las costillas. Espalda apoyada y mínima inclinación.',e:'Echarse hacia atrás y balancearse.',p:'Sube una placa al llegar a 12 reps. Más adelante, dominadas asistidas.'},
+    {n:'Remo en máquina con apoyo de pecho',s:'4×8-12',f:'Pecho pegado al soporte, jala juntando escápulas 1 seg. La columna no carga.',e:'Despegar el pecho del soporte.',p:'Sube una placa al llegar a 12 reps.'},
+    {n:'Jalón agarre ancho',s:'3×8-12',f:'Jala a la parte alta del pecho, control en la subida.',e:'Usar impulso.',p:'Sube una placa al llegar a 12 reps.'},
+    {n:'Face pull',s:'3×12-15',f:'Cuerda a la altura de la cara, abre codos hacia atrás. Core firme.',e:'Peso excesivo que usa trapecio.',p:'Pausa 1 seg y luego sube peso.'},
+    {n:'Curl de bíceps sentado (máquina o mancuernas)',s:'3×8-12',f:'Espalda apoyada, codos fijos, baja en 2 seg.',e:'Balancear el cuerpo.',p:'Sube peso al llegar a 12 reps.'},
+    {n:'Plancha / Pallof press en polea',s:'3×30-45 seg',f:'Core activo sin arquear ni hundir la lumbar. Pallof: resiste la rotación.',e:'Dejar caer la cadera.',p:'Aumenta tiempo o peso gradualmente.'},
   ],
   pullB:[
-    {n:'Remo sentado en polea',s:'4×8-12',f:'Pecho erguido, jala al abdomen y junta escápulas 1 seg.',e:'Redondear la espalda al soltar.',p:'Sube una placa al llegar a 12 reps.'},
-    {n:'Remo con mancuerna a una mano',s:'3×8-12',f:'Apoyo en banca, jala la mancuerna hacia la cadera.',e:'Rotar el torso.',p:'Sube al siguiente par al llegar a 12 reps.'},
-    {n:'Jalón agarre supino cerrado',s:'3×8-12',f:'Palmas hacia ti, jala al pecho alto con control.',e:'Usar impulso.',p:'Sube una placa al llegar a 12 reps.'},
-    {n:'Pájaros en máquina (reverse fly)',s:'3×12-15',f:'Brazos casi rectos, abre hacia atrás apretando la espalda alta.',e:'Encoger los hombros.',p:'Pausa 1 seg y luego sube peso.'},
-    {n:'Curl martillo',s:'3×10-12',f:'Agarre neutro, codos fijos, sube sin balancear.',e:'Balancear el torso.',p:'Sube al siguiente par de mancuernas al llegar a 12 reps.'},
-    {n:'Curl inclinado con mancuernas',s:'3×10-12',f:'Banca a 45°, brazos colgando atrás para estirar el bíceps; baja lento.',e:'Adelantar los codos.',p:'Sube peso al llegar a 12 reps.'},
+    {n:'Remo sentado en polea (espalda neutra)',s:'4×8-12',f:'Pecho erguido, columna neutra, jala al abdomen. Ligero peso al inicio.',e:'Redondear la espalda o balancearse.',p:'Sube una placa al llegar a 12 reps con buena postura.'},
+    {n:'Remo en máquina a una mano / pecho apoyado',s:'3×8-12',f:'Pecho apoyado, jala codo hacia la cadera.',e:'Rotar el torso.',p:'Sube una placa al llegar a 12 reps.'},
+    {n:'Jalón supino cerrado',s:'3×8-12',f:'Palmas hacia ti, jala al pecho alto con control.',e:'Usar impulso.',p:'Sube una placa al llegar a 12 reps.'},
+    {n:'Pájaros en máquina (reverse fly)',s:'3×12-15',f:'Pecho apoyado, abre hacia atrás apretando la espalda alta.',e:'Encoger los hombros.',p:'Pausa 1 seg y luego sube peso.'},
+    {n:'Curl martillo sentado',s:'3×10-12',f:'Espalda apoyada, codos fijos.',e:'Balancear el torso.',p:'Sube al siguiente par al llegar a 12 reps.'},
+    {n:'Curl inclinado con mancuernas',s:'3×10-12',f:'Banca a 45° con espalda apoyada, baja lento.',e:'Adelantar los codos.',p:'Sube peso al llegar a 12 reps.'},
   ],
   legsA:[
-    {n:'Prensa de piernas',s:'4×8-12',f:'Pies a la altura del hombro, baja hasta ~90° de rodilla (no más). Empuja sin bloquear rodillas.',e:'Bajar demasiado profundo — cuida el tendón del cuádriceps.',p:'Sube una placa por lado al llegar a 12 reps SIN molestia.'},
-    {n:'Peso muerto rumano con barra',s:'4×8-10',f:'Cadera atrás, barra pegada a las piernas, espalda neutra. Siente el estiramiento del femoral.',e:'Redondear la espalda.',p:'Sube 2.5-5 kg al llegar a 10 reps.'},
+    {n:'Prensa de piernas',s:'4×8-12',f:'Pies a la altura del hombro, rodilla máx ~90°. Pelvis y espalda baja siempre pegadas al respaldo; si la cadera se despega, es demasiado rango.',e:'Bajar tanto que la pelvis se enrolla (cuida tendón y espalda).',p:'Sube una placa por lado al llegar a 12 reps sin molestia.'},
     {n:'Curl femoral acostado',s:'3×10-12',f:'Cadera pegada a la banca, sube y baja en 3 seg.',e:'Levantar la cadera.',p:'Sube una placa al llegar a 12 reps.'},
-    {n:'Hip thrust con barra',s:'3×8-12',f:'Espalda alta en banca, empuja con talones y aprieta glúteo 1 seg arriba.',e:'Hiperextender la espalda baja.',p:'Sube 5 kg al llegar a 12 reps.'},
+    {n:'Hip thrust en máquina o puente de glúteo',s:'3×10-12',f:'Espalda alta apoyada, empuja con talones y aprieta glúteo 1 seg sin hiperextender la lumbar.',e:'Arquear la espalda baja arriba.',p:'Sube peso poco a poco.'},
     {n:'Extensión de cuádriceps lenta',s:'3×10-12',f:'Peso LIGERO, sube 1 seg y baja en 4 seg. Solo si no hay dolor en el tendón.',e:'Cargar peso alto o hacerla rápida.',p:'Aumenta peso solo si lo toleras 2 semanas sin molestia.'},
-    {n:'Elevación de talones de pie',s:'4×10-15',f:'Rango completo: estira abajo, pausa 1 seg arriba.',e:'Rebotar.',p:'Sube una placa al llegar a 15 reps.'},
+    {n:'Elevación de talones en prensa',s:'4×10-15',f:'Rango completo, pausa 1 seg arriba. Espalda apoyada.',e:'Rebotar.',p:'Sube una placa al llegar a 15 reps.'},
+    {n:'Hiperextensión a 45° solo peso corporal (opcional)',s:'2×10-12',f:'Sube hasta alinear el cuerpo, sin hiperextender. Solo si tu fisio lo aprueba.',e:'Subir de más arqueando la lumbar.',p:'Mantén peso corporal mucho tiempo antes de agregar carga.'},
   ],
   legsB:[
-    {n:'Sentadilla en Smith o hack',s:'4×8-10',f:'Pies adelantados, baja hasta ~90°. Controla la bajada en 3 seg. Haz esta sesión solo si la prensa no te ha molestado 2 semanas.',e:'Bajar profundo o dejar que la rodilla colapse hacia dentro.',p:'Empieza ligero; sube 5 kg por semana si no hay molestia.'},
-    {n:'Sentadilla búlgara con mancuernas',s:'3×8-10 c/pierna',f:'Rango reducido al inicio. Torso ligeramente inclinado, rodilla estable.',e:'Pie delantero muy cerca del banco.',p:'Aumenta rango y luego peso con el tiempo.'},
+    {n:'Prensa de piernas (pies altos)',s:'4×8-12',f:'Pies más altos en la plataforma para sumar glúteo/femoral, rodilla máx ~90°, pelvis pegada.',e:'Despegar la cadera.',p:'Sube una placa al llegar a 12 reps.'},
     {n:'Curl femoral sentado',s:'3×10-12',f:'Ajusta el respaldo, flexiona completo y controla la subida.',e:'Usar impulso.',p:'Sube una placa al llegar a 12 reps.'},
-    {n:'Abducción de cadera en máquina',s:'3×12-15',f:'Inclina ligeramente el torso adelante para activar glúteo medio.',e:'Rebotar al cerrar.',p:'Sube una placa al llegar a 15 reps.'},
+    {n:'Aducción de cadera en máquina',s:'3×12-15',f:'Control en cerrar y abrir, espalda apoyada.',e:'Rebotar.',p:'Sube una placa al llegar a 15 reps.'},
+    {n:'Abducción de cadera en máquina',s:'3×12-15',f:'Inclina ligeramente el torso adelante para glúteo medio.',e:'Rebotar al cerrar.',p:'Sube una placa al llegar a 15 reps.'},
     {n:'Elevación de talones sentado',s:'4×12-15',f:'Rodillas a 90°, rango completo con pausa arriba.',e:'Rango corto.',p:'Sube una placa al llegar a 15 reps.'},
-    {n:'Crunch en polea',s:'3×12-15',f:'Redondea la columna llevando codos hacia rodillas, aprieta abdomen.',e:'Tirar con los brazos.',p:'Sube un bloque al llegar a 15 reps.'},
+    {n:'Dead bug / plancha lateral',s:'3×10 c/lado',f:'Lumbar neutra pegada al suelo, mueve brazo y pierna contraria con control.',e:'Arquear la espalda baja.',p:'Más tiempo o pausa más larga.'},
   ],
 };
 var COMIDAS_C1=[
@@ -620,11 +620,11 @@ var FINDE=[
   {nombre:'Senderismo con bajadas',emoji:'⛰️',estado:'⚠️ Gradual',color:'var(--warn)',nota:'Introduce bajadas gradualmente. Si el tendón responde bien, adelante.'},
 ];
 var PROGRESION=[
-  {e:'Press de banca',c:'4×10 limpio con 1-2 reps en reserva',s:'Sube 2.5 kg y vuelve a 4×6-8'},
-  {e:'Dominadas con lastre',c:'4×10 limpio',s:'Agrega 2.5 kg con cinturón'},
-  {e:'Prensa de piernas',c:'4×12 sin molestia en el tendón',s:'Sube una placa por lado'},
-  {e:'Hip thrust',c:'3×12 con pausa arriba',s:'Sube 5 kg'},
-  {e:'Extensión de cuádriceps lenta',c:'2 semanas sin molestia',s:'Sube un bloque de peso y mantén bajada de 4 seg'},
+  {e:'Press de pecho en máquina',c:'4×12 limpio, espalda apoyada',s:'Sube una placa y vuelve a 4×8-10'},
+  {e:'Jalón / remo en máquina',c:'4×12 con buena postura',s:'Sube una placa'},
+  {e:'Prensa de piernas',c:'4×12 sin molestia en tendón ni espalda',s:'Sube una placa por lado'},
+  {e:'Hip thrust en máquina',c:'3×12 con pausa arriba',s:'Sube peso gradualmente'},
+  {e:'Peso libre (barra/mancuernas pesadas)',c:'4+ semanas sin molestias y visto bueno de tu fisio',s:'Reintroduce un ejercicio a la vez con carga ligera'},
 ];
 var cnSel={};
 
